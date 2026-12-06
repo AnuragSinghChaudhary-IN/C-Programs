@@ -88,15 +88,18 @@ Exp 2 - Implementation of Linked List using Pointers.
 
 
 
+
 #include <stdio.h>
 #include <stdlib.h>
 
+// Structure of a node
 struct Node
 {
     int data;
     struct Node *next;
 };
 
+// Function to insert a node
 void insert(struct Node **head, int value)
 {
     struct Node *newNode, *temp;
@@ -123,6 +126,7 @@ void insert(struct Node **head, int value)
     }
 }
 
+// Function to display the linked list
 void display(struct Node *head)
 {
     struct Node *temp = head;
